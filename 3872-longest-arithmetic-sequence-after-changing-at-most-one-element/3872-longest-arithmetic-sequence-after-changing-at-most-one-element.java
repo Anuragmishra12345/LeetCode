@@ -40,7 +40,6 @@ class Solution {
                 if(i<n-2 && nums[i+2]-nums[i+1]==d) r=right[i+1];
 
                 ans=Math.max(ans,1+l+r);
-
             }
         }
         return ans;
