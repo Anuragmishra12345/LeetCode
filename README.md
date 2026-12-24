@@ -1052,6 +1052,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0227-basic-calculator-ii](https://github.com/Anuragmishra12345/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0231-power-of-two](https://github.com/Anuragmishra12345/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Anuragmishra12345/LeetCode/tree/main/0258-add-digits/) | Easy |
+| [0319-bulb-switcher](https://github.com/Anuragmishra12345/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/Anuragmishra12345/LeetCode/tree/main/0343-integer-break/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Anuragmishra12345/LeetCode/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anuragmishra12345/LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -1589,6 +1590,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Anuragmishra12345/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/Anuragmishra12345/LeetCode/tree/main/1025-divisor-game/) | Easy |
 ## Impartial Game
 | Problem Name | Difficulty |
