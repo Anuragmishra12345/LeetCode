@@ -274,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/Anuragmishra12345/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Anuragmishra12345/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Anuragmishra12345/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Anuragmishra12345/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/Anuragmishra12345/LeetCode/tree/main/3900-longest-balanced-substring-after-one-swap/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Anuragmishra12345/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Backtracking
@@ -900,6 +901,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3838-weighted-word-mapping](https://github.com/Anuragmishra12345/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Anuragmishra12345/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Anuragmishra12345/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Anuragmishra12345/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1111,6 +1113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3875-construct-uniform-parity-array-i](https://github.com/Anuragmishra12345/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Anuragmishra12345/LeetCode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Anuragmishra12345/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/Anuragmishra12345/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
